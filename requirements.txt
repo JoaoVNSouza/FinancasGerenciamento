@@ -1,0 +1,7 @@
+django
+psycopg2
+waitress
+whitenoise
+gunicorn
+Pillow
+weasyprint

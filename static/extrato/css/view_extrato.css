@@ -1,0 +1,55 @@
+.card {
+    background-color: var(--main-color) !important;
+    color: white !important;
+}
+
+.link-limpar {
+    color: black;
+    /*Ocultar o sublinhado do link*/
+    text-decoration: none;
+    background-color: red !important; 
+}
+
+.botao-limpar{
+    background-color: red !important; 
+}
+
+table{
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.linha{
+    height: 40px;
+    color: white;
+    background-color: var(--dark-color);
+    padding: 20px;
+}
+
+
+td, th{
+    padding: 20px;
+}
+
+tr{
+    background-color: var(--main-color);
+    color: white;
+
+}
+
+.botao-secundario{
+
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+    border: 2px solid var(--contrast-color);
+    padding: 10px;
+    border-radius: 15px;
+    width: 100%;
+    display: block;
+    text-align: center;
+
+}
+
