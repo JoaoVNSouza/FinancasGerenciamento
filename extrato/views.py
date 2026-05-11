@@ -7,7 +7,6 @@ from django.template.loader import render_to_string
 from django.conf import settings
 import os
 from io import BytesIO
-from weasyprint import HTML
 
 
 # Create your views here.
@@ -86,6 +85,8 @@ def view_extrato(request):
 
 
 def exportar_pdf(request):
+    from weasyprint import HTML  # import lazy: GTK runtime só é exigido aqui
+
     valores = Valores.objects.filter(data__month=datetime.now().month)
     contas = Conta.objects.all()
     categorias = Categoria.objects.all()
